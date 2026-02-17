@@ -33,6 +33,7 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 - **COMP 4901a** — Distributed Systems
 
 - **AWS SAA (In progress)** — [Certification details](/aws-saa.html)
+- **AWS AIF-C01 (In progress)** — [Certification details](/aws-aif.html)
 
 ### Mathematics & Statistics
 
