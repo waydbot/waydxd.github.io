@@ -7,7 +7,7 @@ title: "Jenson Chan | Portfolio"
 
 Hi, I'm Jenson — a Computer Science undergraduate at HKUST (2022–2026) who lives in the computer more than in the real world.
 
-I'm a shy Linux user (I no longer use Arch btw), constantly hopping between distros and obsessively tweaking my desktop environment until it's *just right*.
+I'm a shy Linux user (I use Arch btw), constantly hopping between distros and obsessively tweaking my desktop environment until it's *just right*.
 
 > *A computer is like air conditioning – it becomes useless when you open Windows.* — Linus Torvalds
 
