@@ -2,7 +2,7 @@
 # **How I Passed the AWS AI Practitioner (AIF‑C01) in 1 Day**
 (…or 3 days, but I spent 2 of them doing absolutely nothing)
 
-I didn’t plan to take the AWS AI Practitioner exam on short notice — but with a machine learning background and some hands‑on AI project experience, I wanted to see whether it was possible to prepare *properly* in just one day.
+I didn’t plan to take the AWS AI Practitioner exam on short notice — I only took it cuz I got a free voucher and didn’t want to waste it. But with academic stuff going on, I procrastinated until the last minute and decided to see if I could speedrun the whole thing in one day.
 
 Spoiler: it is.
 
@@ -131,7 +131,7 @@ If you’ve done ML before, many questions feel intuitive.
 
 ## **🏅 Result**
 
-I passed — and here’s the badge:  
+I passed with 827/1000 — and here’s the badge:  
 [https://www.credly.com/badges/4a730a13-5d26-4adf-a5c9-0bfa01c925d5/public_url](https://www.credly.com/badges/4a730a13-5d26-4adf-a5c9-0bfa01c925d5/public_url)
 
 ---
