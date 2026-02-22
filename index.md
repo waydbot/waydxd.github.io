@@ -52,7 +52,7 @@ I'm passionate about full-stack development — I love crafting frontends just a
 ## 🎧 Beyond Code
 
 - Not a sports person at all.
-- Obsessed with indie‑pop — especially old Grimes tracks (Miss Anthropocene is good tho), Pearly Drops, Magdalena Bay...
+- Obsessed with cyber entities!! Grimes, Pearly Drops, Magdalena Bay, Yeule...
 - Sometimes I drift into Lorde’s discography.
 - Trying to treasure the older Grimes era. 請格萊美鼠再出一張像藝術天使般高質的專輯 🙏
 - Still figuring myself out, just like everyone else.
