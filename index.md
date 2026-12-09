@@ -13,8 +13,6 @@ I'm a shy Linux user (I use Arch btw), constantly hopping between distros and ob
 
 I'm moving toward DevOps and cloud infrastructure — currently learning Terraform, after earning AWS Solutions Architect Associate (following AI Practitioner). AI/ML still fascinates me, though I have a love-hate relationship with the math behind it.
 
-**Currently:** building Vox at HKU, and open to DevOps / Cloud roles (AI/ML also welcome) — ideally around Science Park.
-
 ---
 
 ## 🎓 Education
