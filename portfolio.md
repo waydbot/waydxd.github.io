@@ -32,7 +32,7 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 - **COMP 4621** — Computer and Communication Networks
 - **COMP 4901a** — Distributed Systems
 
-- **AWS SAA (In progress)** — [Certification details](/aws-saa.html)
+- **AWS SAA (Passed)** — [Certification details](/aws-saa.html)
 - **AWS AIF-C01 (Passed)** — [Certification details](/aws-aif.html)
 
 ### Mathematics & Statistics
@@ -62,13 +62,13 @@ A comprehensive collection of my coursework, projects, and learning journey at H
 - **Frontend:** Vue.js, React, Naive UI
 - **Backend:** Spring Boot, Ktor, Gin-gonic, Node.js
 - **Database:** MySQL, SQLite, MapDB
-- **Development:** Git, Docker, Maven, Gradle
+- **Development:** Git, Maven, Gradle
+- **Cloud & Infra:** AWS (SAA, AIF), Docker, Kubernetes, Terraform (learning)
 - **Design:** Figma, Adobe Creative Suite
 
 ### Areas of Interest
 
-- Full-stack Web Development
-- User Experience Design
+- DevOps & Cloud Infrastructure
 - Artificial Intelligence & Machine Learning
 - Human-Computer Interaction
 - Software Engineering Best Practices
